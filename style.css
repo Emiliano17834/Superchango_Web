@@ -1,6 +1,32 @@
-/* Esto le da estilo a la imagen que está dentro de la caja de superchango */
+/* --- ESTILO DE LOS BOTONES NARANJAS --- */
+.boton-about {
+  display: inline-block;
+  background-color: #804341; /* Color naranja llamativo */
+  color: rgb(0, 0, 0); /* Letras blancas */
+  padding: 10px 20px; /* Tamaño del botón */
+  text-decoration: none; /* Quita la línea fea de abajo */
+  font-weight: bold; /* Letra negrita */
+  border-radius: 20px; /* Bordes redondeados de botón */
+  margin-bottom: 20px; /* Espacio abajo de cada botón */
+  transition: background-color 0.3s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* Efecto cuando pasas el cursor por encima del botón */
+.boton-about:hover {
+  background-color: #633f3f; /* Un naranja más oscuro */
+}
+
+/* --- ESTILO DE LA FOTO DEL SUPERCHANGO --- */
 .superchango img {
   width: 20%;
   height: auto;
-  border-radius: 10px; /* ¡Le da un toque redondeado muy genial a las esquinas! */
+  border-radius: 10px; /* ¡Esquinas redondeadas muy geniales! */
+}
+
+/* --- ESTILO DEL PIE DE PÁGINA (FOOTER) --- */
+footer {
+  margin-top: 50px; /* Espacio para que no esté amontonado abajo */
+  text-align: center; /* Centra el texto */
+  font-size: 14px; /* Texto un poco más chico */
+  color: #777; /* Un color gris muy profesional */
 }
