@@ -1,0 +1,6 @@
+/* Esto le da estilo a la imagen que está dentro de la caja de superchango */
+.superchango img {
+  width: 20%;
+  height: auto;
+  border-radius: 10px; /* ¡Le da un toque redondeado muy genial a las esquinas! */
+}
