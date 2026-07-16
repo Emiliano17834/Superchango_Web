@@ -1,8 +1,7 @@
-/* --- ESTILO DE LOS BOTONES NARANJAS --- */
 .boton-about {
   display: inline-block;
-  background-color: #804341; /* Color naranja llamativo */
-  color: rgb(0, 0, 0); /* Letras blancas */
+  background-color: #804341; /* ¡Color café Superchango! 🐵 */
+  color: white; /* Letras blancas para que resalten excelente */
   padding: 10px 20px; /* Tamaño del botón */
   text-decoration: none; /* Quita la línea fea de abajo */
   font-weight: bold; /* Letra negrita */
